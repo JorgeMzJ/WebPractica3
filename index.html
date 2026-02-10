@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <meta charset="utf-8">
+    <title>Unidad 2 - APIs</title>
+    <style>
+        body {
+            font-family: 'Google Sans', sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        .botontremendo{
+            background-color: #007bff;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .botontremendo:hover {
+            background-color: #0056b3;
+        }
+        #resultados {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            padding: 25px;
+            margin-top: 20px;
+            width: 100%;
+            max-width: 500px;
+        }
+        .usuario-card {
+            background: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 6px;
+            padding: 15px;
+            margin-bottom: 10px;
+            list-style: none;
+        }
+        #out {
+            margin-top: 20px;
+            color: #6c757d;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>Unidad 2 – APIsCombinadas</h1>
+    <!--Botón para obtener ubicación-->
+    <button class="botontremendo" id="btn">Obtener mi ubicación</button>
+
+    <!--Recuadro para mostrar los datos obtenidos-->
+    <div id="resultados" style="display:none;">
+        <h2>Información de tu ubicación:</h2>
+        <p>📍 <strong>Tipo de ubicación:</strong> <span id="tipoUbicacion" style="font-weight: bold;"></span></p>
+        <p>📌 <strong>Latitud:</strong> <span id="latitud"></span></p>
+        <p>🌐 <strong>Longitud:</strong> <span id="longitud"></span></p>
+        <p>🏙️ <strong>Ciudad:</strong> <span id="ciudad"></span></p>
+        <ul id="lista-usuarios"></ul>
+    </div>
+
+    <!--Mensaje de espera-->
+    <pre id="out">⌛ Esperando acción...</pre>
+
+    <!--Link para utilizar el archivo JavaScript-->
+    <script src="app.js"></script>
+</body>
+
+</body>
+</html>
